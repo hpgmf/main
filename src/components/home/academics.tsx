@@ -1,13 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowLeft,
-  ArrowRight,
-  GraduationCap,
-  HeartPulse,
-  Stethoscope,
-  UsersRound,
-} from "lucide-react";
+import { ArrowRight, GraduationCap, Stethoscope } from "lucide-react";
 
 const programs = [
   {
@@ -18,7 +11,7 @@ const programs = [
     description:
       "A comprehensive medical education designed to build strong scientific foundations, clinical understanding and a patient-centred approach to healthcare.",
     image: "/home/mbbs.webp",
-    href: "/academics/mbbs",
+    href: "/academics#courses",
     icon: Stethoscope,
     features: [
       {
@@ -31,38 +24,13 @@ const programs = [
       },
     ],
   },
-  {
-    number: "02",
-    title: "B.Sc. Nursing",
-    fullName: "Bachelor of Science in Nursing",
-    tagline: "Care Today. A Healthier Tomorrow.",
-    description:
-      "A professional nursing programme focused on developing clinical knowledge, practical skills, compassionate care and confidence across healthcare settings.",
-    image: "/home/nursing.webp",
-    href: "/academics/bsc-nursing",
-    icon: HeartPulse,
-    features: [
-      {
-        icon: HeartPulse,
-        label: "Patient Care",
-      },
-      {
-        icon: UsersRound,
-        label: "Practical Learning",
-      },
-    ],
-  },
 ];
 
 /* =========================================================
    PROGRAM CARD
 ========================================================= */
 
-function ProgramCard({
-  program,
-}: {
-  program: (typeof programs)[number];
-}) {
+function ProgramCard({ program }: { program: (typeof programs)[number] }) {
   const ProgramIcon = program.icon;
 
   return (
@@ -277,7 +245,6 @@ function ProgramCard({
               "
             >
               Explore Program
-
               <span
                 className="
                   flex
@@ -340,10 +307,7 @@ export default function Academics() {
         className="pointer-events-none absolute -left-48 top-20 size-[480px] rounded-full bg-light-blue/30 blur-[150px]"
       />
 
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-48 bottom-0 size-[480px] rounded-full bg-light-blue/25 blur-[150px]"
-      />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-48 bottom-0 size-[480px] rounded-full bg-light-blue/25 blur-[150px]" />
 
       {/* =====================================================
           HEADING
@@ -360,96 +324,18 @@ export default function Academics() {
           </div>
 
           <h2 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.035em] text-navy sm:text-4xl lg:text-[48px]">
-            Courses We Offer
+            MBBS Programme
           </h2>
 
           <p className="mt-4 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">
-            Preparing future healthcare professionals through
-            knowledge, practical learning and a commitment to
-            compassionate care.
+            Preparing future doctors through knowledge, practical learning and a
+            commitment to compassionate care.
           </p>
         </div>
       </div>
 
-      {/* =====================================================
-          MOBILE CAROUSEL
-      ===================================================== */}
-
-      <div className="relative mt-9 lg:hidden">
-        {/*
-          Important:
-          Intentionally not inside max-w container.
-          This allows horizontal swipe.
-        */}
-
-        <div
-          className="
-            academics-mobile-slider
-            flex
-            snap-x
-            snap-mandatory
-            gap-4
-            overflow-x-auto
-            scroll-smooth
-            pl-5
-            pr-10
-            sm:pl-6
-            sm:pr-14
-          "
-        >
-          {programs.map((program) => (
-            <div
-              key={program.title}
-              className="
-                w-[86vw]
-                max-w-[430px]
-                shrink-0
-                snap-start
-                first:ml-0
-              "
-            >
-              <ProgramCard program={program} />
-            </div>
-          ))}
-        </div>
-
-        {/* Swipe hint */}
-
-        <div className="mx-auto mt-5 flex max-w-7xl items-center justify-between px-5 sm:px-6">
-          <div className="flex items-center gap-2">
-            {programs.map((program, index) => (
-              <span
-                key={program.title}
-                className={
-                  index === 0
-                    ? "h-[3px] w-8 rounded-full bg-navy"
-                    : "h-[3px] w-5 rounded-full bg-navy/15"
-                }
-              />
-            ))}
-          </div>
-
-          <div className="flex items-center gap-2 text-[11px] font-medium text-muted-foreground">
-            <span>Swipe to explore</span>
-
-            <ArrowRight className="size-3.5 stroke-[1.5]" />
-          </div>
-        </div>
-      </div>
-
-      {/* =====================================================
-          DESKTOP GRID
-      ===================================================== */}
-
-      <div className="relative mx-auto mt-14 hidden max-w-7xl px-5 sm:px-6 lg:block lg:px-8">
-        <div className="grid grid-cols-2 gap-6">
-          {programs.map((program) => (
-            <ProgramCard
-              key={program.title}
-              program={program}
-            />
-          ))}
-        </div>
+      <div className="relative mx-auto mt-9 max-w-7xl px-5 sm:px-6 lg:mt-14 lg:px-8">
+        <ProgramCard program={programs[0]} />
       </div>
 
       {/* =====================================================
@@ -486,37 +372,17 @@ export default function Academics() {
             </p>
 
             <p className="mt-2 max-w-xl text-base font-semibold leading-6 text-navy sm:text-lg">
-              Explore academics, admissions and opportunities to
-              begin your journey in healthcare.
+              Explore academics, admissions and opportunities to begin your
+              journey in healthcare.
             </p>
           </div>
 
           <Link
-            href="/admissions"
-            className="
-              group
-              relative
-              z-10
-              mt-5
-              inline-flex
-              shrink-0
-              items-center
-              gap-2
-              rounded-full
-              bg-navy
-              px-5
-              py-3
-              text-sm
-              font-semibold
-              text-white
-              transition-all
-              duration-300
-              hover:bg-red
-              sm:mt-0
+            href="/academics#admissions"
+            className=" group relative z-10 mt-5 inline-flex shrink-0 items-center gap-2 rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-red sm:mt-0
             "
           >
             Admissions
-
             <ArrowRight className="size-4 stroke-[1.5] transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </div>

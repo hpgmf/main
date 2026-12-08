@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 
 const primaryLinks = [
-  { label: "Home", href: "/" },
+  { label: "Home", href: "/medical-college" },
   { label: "About Us", href: "/about" },
   { label: "Academics", href: "/academics" },
   { label: "Careers", href: "/careers" },
@@ -97,7 +97,7 @@ export default function SiteFooter() {
             ============================================ */}
 
             <div>
-              <Link href="/" className="inline-block">
+              <Link href="/medical-college" className="inline-block">
                 <p className="text-xl font-semibold tracking-[-0.03em] text-white">
                   HPGMF
                 </p>
@@ -188,10 +188,10 @@ export default function SiteFooter() {
                     </p>
 
                     <a
-                      href="mailto:info@hpgmf.org"
+                      href="mailto:careers@hpghoshfoundation.org"
                       className="mt-1 block break-all text-[12px] text-white/70 transition-colors hover:text-white"
                     >
-                      info@hpgmf.org
+                      careers@hpghoshfoundation.org
                     </a>
                   </div>
                 </div>

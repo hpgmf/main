@@ -83,17 +83,17 @@ export function ContactPageContent() {
 
               <ContactItem icon={Mail} label="Email">
                 <p className="text-[14px] font-medium text-navy">
-                  Enquiry Email 
+                  General enquiry email to be updated
                 </p>
 
                 <p className="mt-1 text-[12px] text-muted-foreground">
-                  Careers: info@hpgmf.org
+                  Careers: careers@hpghoshfoundation.org
                 </p>
               </ContactItem>
 
               <ContactItem icon={Phone} label="Phone">
                 <p className="text-[14px] font-medium text-navy">
-                  033 6523 4545
+                  Contact number to be updated
                 </p>
               </ContactItem>
             </div>

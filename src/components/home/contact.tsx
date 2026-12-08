@@ -1,6 +1,6 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 
-const EMAIL = "info@hpgmf.org";
+const EMAIL = "info@hpghoshmemorial.org";
 
 export default function Contact() {
   return (

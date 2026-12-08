@@ -13,7 +13,7 @@ import { Menu, X } from "lucide-react";
 const navItems = [
   {
     label: "Home",
-    href: "/",
+    href: "/medical-college",
   },
   {
     label: "About Us",
@@ -43,7 +43,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  const isHomePage = pathname === "/";
+  const isHomePage = pathname === "/medical-college";
 
   /* ======================================================
      SCROLL
@@ -81,8 +81,8 @@ export default function Navbar() {
     !isHomePage || isScrolled || isOpen;
 
   const isActiveLink = (href: string) => {
-    if (href === "/") {
-      return pathname === "/";
+    if (href === "/medical-college") {
+      return pathname === "/medical-college";
     }
 
     return pathname === href || pathname.startsWith(`${href}/`);
@@ -132,7 +132,7 @@ export default function Navbar() {
 
         <div className="flex shrink-0 items-center">
           <Link
-            href="/"
+            href="/medical-college"
             aria-label="HP Ghosh Memorial Foundation - Home"
             className="
               relative
