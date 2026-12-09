@@ -31,7 +31,7 @@ export default function Preloader({ leaving = false }: PreloaderProps) {
       >
         <div className="pl-logo">
           <Image
-            src="/logo.png"
+            src="/logomed.png"
             alt="HP Ghosh Memorial Foundation"
             width={130}
             height={90}

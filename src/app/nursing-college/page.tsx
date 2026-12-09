@@ -332,7 +332,7 @@ export default function NursingCollegePage() {
       <header className="sticky top-0 z-50 border-b border-border bg-white/95 shadow-[0_8px_30px_rgba(23,40,92,0.04)] backdrop-blur-xl">
         <div className="mx-auto flex max-w-[1240px] flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-8 lg:px-10">
           <Link href="/nursing-college" className="flex shrink-0 items-center gap-3" aria-label="Nursing College home">
-            <Image src="/logo.png" alt="H P Ghosh Memorial Foundation" width={180} height={80} priority className="h-auto w-[72px] object-contain sm:w-[84px]" />
+            <Image src="/logonur.png" alt="H P Ghosh Memorial Foundation" width={180} height={80} priority className="h-auto w-[72px] object-contain sm:w-[84px]" />
             <span className="border-l border-border pl-3 text-xs font-semibold leading-5 sm:text-sm">H.P. Ghosh<br />Nursing College</span>
           </Link>
           <Link href="/" className="inline-flex items-center gap-2 rounded-xl border border-border px-3 py-2 text-xs font-semibold text-navy transition-colors hover:border-red hover:text-red sm:order-3 sm:px-4"><ArrowLeft className="size-4" aria-hidden="true" /> Switch College</Link>

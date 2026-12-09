@@ -145,7 +145,7 @@ export default function Navbar() {
             "
           >
             <Image
-              src="/logo.png"
+              src="/logomed.png"
               alt="HP Ghosh Memorial Foundation"
               width={180}
               height={80}

@@ -123,7 +123,7 @@ export default function Template({
             {/* LOGO */}
             <div className="preloader-logo">
               <Image
-                src="/logo-old.png"
+                src="/logomed.png"
                 alt="H P Ghosh Memorial Foundation"
                 width={300}
                 height={120}
