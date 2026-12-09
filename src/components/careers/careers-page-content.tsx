@@ -298,7 +298,7 @@ export function CareerPageContent() {
                   </p>
 
                   <p className="mt-2 text-sm font-medium leading-6 text-navy">
-                    [Insert Date / e.g., 30th September 2026]
+                    31st January, 2027
                   </p>
                 </div>
 
@@ -308,7 +308,7 @@ export function CareerPageContent() {
                   </p>
 
                   <p className="mt-2 text-sm font-medium text-navy">
-                    +91-[0000000000] |
+                    033-65234545
                   </p>
                 </div>
               </div>
