@@ -87,7 +87,7 @@ export function ContactPageContent() {
                 </p>
 
                 <p className="mt-1 text-[12px] text-muted-foreground">
-                  Careers: careers@hpghoshfoundation.org
+                  Careers: info@hpgmf.org
                 </p>
               </ContactItem>
 
