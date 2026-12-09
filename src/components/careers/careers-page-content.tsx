@@ -1,3 +1,4 @@
+import { SubmissionForm } from "@/components/forms/submission-form";
 
 import Image from "next/image";
 import { ArrowRight, Mail, MapPin, BriefcaseBusiness } from "lucide-react";
@@ -313,21 +314,10 @@ export function CareerPageContent() {
               </div>
             </div>
 
-            <div className="flex flex-col items-start justify-between gap-5 border-t border-border bg-light-blue/30 p-6 sm:flex-row sm:items-center sm:p-8">
-              <p className="max-w-sm text-sm leading-6 text-navy/70">
-                Submit your application with the required documents via email.
-              </p>
-
-              <a
-                href="mailto:info@hpgmf.org"
-                className="group inline-flex h-11 shrink-0 items-center gap-2 rounded-xl bg-red px-6 text-xs font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg"
-              >
-                Apply via Email
-                <ArrowRight
-                  className="h-4 w-4 transition-transform group-hover:translate-x-1"
-                  strokeWidth={1.7}
-                />
-              </a>
+            <div className="border-t border-border bg-light-blue/20 p-6 sm:p-8">
+              <h3 className="text-xl font-semibold text-navy">Submit your application online</h3>
+              <p className="mt-2 text-sm leading-6 text-muted-foreground">For campus-specific faculty recruitment, use the <a className="font-semibold text-navy underline" href="/medical-college#faculty-apply">Medical College application</a> or the <a className="font-semibold text-navy underline" href="/nursing-college#careers">Nursing College application</a>. For general Foundation recruitment, use the form below.</p>
+              <SubmissionForm kind="careers" />
             </div>
           </div>
         </div>

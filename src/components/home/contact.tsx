@@ -98,7 +98,7 @@ export default function Contact() {
                   <div className="mt-6 h-px bg-white/10" />
 
                   <a
-                    href={`mailto:${EMAIL}`}
+                    href="/contact"
                     className="
                       group
                       mt-5
@@ -123,7 +123,7 @@ export default function Contact() {
                       sm:min-w-[190px]
                     "
                   >
-                    <span>Send an email</span>
+                    <span>Send an enquiry</span>
 
                     <span className="ml-6 flex size-8 items-center justify-center rounded-full bg-light-blue/70 transition-colors duration-300 group-hover:bg-white/15">
                       <ArrowUpRight className="size-4 stroke-[1.5] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

@@ -1,3 +1,4 @@
+import { SubmissionForm } from "@/components/forms/submission-form";
 import {
   ArrowUpRight,
   CalendarDays,
@@ -279,7 +280,7 @@ export default function Career() {
                   {/* Apply */}
 
                   <a
-                    href="mailto:pradip.bandyopadhyay@fitrust.org?subject=Application%20for%20Faculty%20Position%20-%20HP%20Ghosh%20Memorial%20Medical%20College"
+                    href="/medical-college#faculty-apply"
                     className="
                       group
                       mt-5
@@ -312,12 +313,16 @@ export default function Career() {
                   </a>
 
                   <p className="mt-3 break-all text-[9px] leading-4 text-white/40">
-                    pradip.bandyopadhyay@fitrust.org
+                    info@hpgmf.org
                   </p>
                 </div>
               </aside>
             </div>
           </div>
+        </div>
+        <div id="faculty-apply" className="relative mx-auto mt-10 max-w-3xl scroll-mt-28 rounded-[24px] border border-border bg-white p-6 shadow-sm sm:p-8">
+          <h3 className="text-xl font-semibold text-navy">Apply for a Medical College faculty position</h3>
+          <SubmissionForm kind="faculty" />
         </div>
       </div>
     </section>

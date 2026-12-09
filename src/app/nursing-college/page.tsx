@@ -1,3 +1,4 @@
+import { SubmissionForm } from "@/components/forms/submission-form";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -439,6 +440,10 @@ export default function NursingCollegePage() {
                   information regarding eligibility, application submission and the recruitment process.
                 </p>
               </div>
+            </div>
+            <div className="mx-auto mt-9 max-w-3xl rounded-2xl border border-border bg-white p-6 shadow-sm sm:p-8">
+              <h3 className="text-xl font-semibold text-navy">Apply for a Nursing College faculty position</h3>
+              <SubmissionForm kind="nursing" />
             </div>
           </div>
         </section>
