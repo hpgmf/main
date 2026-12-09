@@ -93,7 +93,7 @@ export function ContactPageContent() {
 
               <ContactItem icon={Phone} label="Phone">
                 <p className="text-[14px] font-medium text-navy">
-                  Contact number to be updated
+                  033-65234545
                 </p>
               </ContactItem>
             </div>
